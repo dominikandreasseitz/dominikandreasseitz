@@ -1,5 +1,5 @@
 ## Hi there 👋
-I'm Dominik, a software engineer with a focus in Machine Learning.
+I'm Dominik, a software engineer with a focus in Machine Learning, I currently work as a quantitative developer.
 Contact me via [Email](mailto:dominik.andreas.seitz@gmail.com) or
 [LinkedIn](https://www.linkedin.com/in/dominik-andreas-seitz-0689/).
 
